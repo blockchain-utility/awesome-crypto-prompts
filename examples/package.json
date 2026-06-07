@@ -1,0 +1,16 @@
+{
+  "name": "crypto-dapp-example",
+  "version": "1.0.0",
+  "dependencies": {
+    "crypto-balance-checker": "^1.0.2",
+    "token-price-fetcher": "^1.0.2",
+    "eth-gas-price-oracle": "^1.0.2",
+    "solana-web3-connect": "^1.0.2",
+    "ethers-contract-factory": "^1.0.2",
+    "web3-react-provider": "^1.0.2",
+    "ethereum-transaction-builder": "^1.0.2",
+    "cross-chain-bridge-sdk": "^1.0.2",
+    "nft-metadata-fetcher": "^1.0.2",
+    "uniswap-v4-sdk-helper": "^1.0.2"
+  }
+}
